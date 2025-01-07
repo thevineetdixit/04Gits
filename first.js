@@ -13,6 +13,9 @@ console.log("Hello Coders");
 console.log("Hello Ji");
 
 
+const c = 20+10;
+console.log(c);
+
 
 //  code likho
 //  5 member code likh rhe hai
